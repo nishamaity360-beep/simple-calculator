@@ -1,9 +1,11 @@
 while True:
-
+    try:
     num1  = float(input("Enter a number: "))
     num2  = float(input("Enter a second number: "))
     operator  = input("Enter an operator: ")
-
+    except ValueError:
+        print("Invalid input. Please enter valid integers.")
+        continue
     if operator == '+':
        print(num1 + num2)
     elif operator == '-':
